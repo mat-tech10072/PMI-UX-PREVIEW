@@ -41,7 +41,6 @@ This site does not collect feedback itself.
 - `index.html` is the page shell. A copy of it sits in each page folder and in `404.html` so that every page
   address can be opened or refreshed directly on GitHub Pages; `app.js` reads the address and renders the page.
 - The site is served from the `/PMI-UX-PREVIEW/` sub-path, set once in the `<base href>` of the shell.
-- `preview.css` styles the design-preview notice at the foot of the window.
 - Fonts and image credits: see `ASSET-CREDITS.md`.
 
 ## Reuse
