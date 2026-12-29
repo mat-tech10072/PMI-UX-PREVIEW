@@ -1,0 +1,14 @@
+/* Public design preview only. Not part of the accepted frontend baseline.
+   A slim, fixed notice identifying the site as a design preview. The page is padded by the notice height so
+   that nothing in the footer is covered. */
+:root { --preview-notice-h: 30px; }
+body { padding-bottom: var(--preview-notice-h); }
+.preview-notice { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; display: flex; align-items: center; justify-content: center; min-height: var(--preview-notice-h); padding: 0 1rem; padding-bottom: env(safe-area-inset-bottom, 0px); background: #0e1216; color: #dfe5e6; border-top: 1px solid #ffffff24; }
+.preview-notice p { margin: 0; font: 400 .7rem/1.35 "DM Sans", Arial, sans-serif; letter-spacing: .01em; text-align: center; }
+.preview-notice strong { font-weight: 600; color: #fff; }
+@media (max-width: 1023px) { .preview-notice__more { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; } }
+@media (max-width: 479px) { :root { --preview-notice-h: 44px; } .preview-notice__sep { display: none; } .preview-notice__lead { display: block; } }
+/* The open menu stops above the notice, so its last link is never covered on short screens. */
+@media (max-width: 1023px) { .menu-panel { max-height: calc(100vh - 76px - var(--preview-notice-h)); max-height: calc(100dvh - 76px - var(--preview-notice-h)); } }
+@media (min-width: 1024px) and (max-width: 1199px) { .menu-panel { max-height: calc(100vh - 142px - var(--preview-notice-h)); max-height: calc(100dvh - 142px - var(--preview-notice-h)); } }
+@media print { .preview-notice { position: static; } body { padding-bottom: 0; } }

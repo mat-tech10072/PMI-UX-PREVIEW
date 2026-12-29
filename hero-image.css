@@ -1,0 +1,26 @@
+.home-hero__hands {
+  position: absolute;
+  z-index: -1;
+  right: calc(-12% - 2cm);
+  bottom: -9%;
+  width: min(91vw, 1320px);
+  max-height: 108%;
+  object-fit: contain;
+  object-position: right bottom;
+  pointer-events: none;
+  filter: drop-shadow(0 18px 24px #0004);
+}
+
+@media (max-width: 1023px) {
+  .home-hero { min-height: calc(680px - 2cm); }
+  .home-hero__hands { right: calc(-28% - 2cm); bottom: -5%; width: min(125vw, 960px); max-height: 88%; }
+}
+
+@media (max-width: 640px) {
+  .home-hero { min-height: calc(620px - 2cm); }
+  .home-hero__hands { right: calc(-54% - 2cm); bottom: 1%; width: 176vw; max-height: 76%; opacity: .9; }
+}
+
+@media (min-width: 1024px) {
+  .home-hero { min-height: calc(760px - 2cm); }
+}
